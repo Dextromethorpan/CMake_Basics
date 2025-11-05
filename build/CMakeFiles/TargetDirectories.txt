@@ -1,0 +1,4 @@
+C:/Desktop/Programming/C++/Pack_Books/CMake/build/CMakeFiles/math.dir
+C:/Desktop/Programming/C++/Pack_Books/CMake/build/CMakeFiles/app.dir
+C:/Desktop/Programming/C++/Pack_Books/CMake/build/CMakeFiles/ALL_BUILD.dir
+C:/Desktop/Programming/C++/Pack_Books/CMake/build/CMakeFiles/ZERO_CHECK.dir

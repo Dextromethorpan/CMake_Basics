@@ -1,0 +1,10 @@
+^C:\DESKTOP\PROGRAMMING\C++\PACK_BOOKS\CMAKE\BUILD\CMAKEFILES\48697DFF9311B89CDA7490A79BC98577\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Desktop/Programming/C++/Pack_Books/CMake -BC:/Desktop/Programming/C++/Pack_Books/CMake/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Desktop/Programming/C++/Pack_Books/CMake/build/SimpleProject.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
